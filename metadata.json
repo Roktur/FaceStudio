@@ -1,0 +1,5 @@
+{
+  "name": "FACE STUDIO",
+  "description": "A high-fidelity AI face studio using Gemini Nano Banana model for identity-preserving image generation.",
+  "requestFramePermissions": []
+}
